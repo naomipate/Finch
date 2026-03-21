@@ -1,0 +1,86 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "demo",
+      "email": "demo@finch.local",
+      "password": "password"
+    }
+  ],
+  "accounts": [
+    {
+      "id": 1,
+      "userId": 1,
+      "name": "Checking",
+      "balance": 1000.00
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "name": "Savings",
+      "balance": 5000.00
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "userId": 1,
+      "name": "Salary",
+      "type": "INCOME"
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "name": "Groceries",
+      "type": "EXPENSE"
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "name": "Rent",
+      "type": "EXPENSE"
+    }
+  ],
+  "budgets": [
+    {
+      "id": 1,
+      "userId": 1,
+      "categoryId": 2,
+      "name": "Groceries March",
+      "amount": 400.00,
+      "month": "2026-03"
+    }
+  ],
+  "transactions": [
+    {
+      "id": 1,
+      "userId": 1,
+      "accountId": 1,
+      "categoryId": 1,
+      "description": "Paycheck",
+      "amount": 2500.00,
+      "date": "2026-03-01",
+      "type": "INCOME"
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "accountId": 1,
+      "categoryId": 2,
+      "description": "Weekly groceries",
+      "amount": 85.75,
+      "date": "2026-03-10",
+      "type": "EXPENSE"
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "accountId": 1,
+      "categoryId": 3,
+      "description": "Monthly rent",
+      "amount": 1200.00,
+      "date": "2026-03-05",
+      "type": "EXPENSE"
+    }
+  ]
+}
